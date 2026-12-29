@@ -1,0 +1,14 @@
+.{
+    .name = .mayuri,
+    .version = "0.0.0",
+    .fingerprint = 0xcc9064ff2564e184,
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "src",
+        "build.zig",
+        "build.zig.zon",
+        "LICENSE",
+        "README.md",
+    },
+}
